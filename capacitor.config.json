@@ -1,0 +1,12 @@
+{
+  "appId": "com.lifeflow.ai.lifeflow.ai",
+  "appName": "lifeflow-ai",
+  "webDir": "dist",
+  "backgroundColor": "#00000000",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#488AFF"
+    },
+    "CapacitorUpdater": {}
+  }
+}
